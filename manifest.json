@@ -1,0 +1,1 @@
+{"name": "말랑 십이지", "short_name": "말랑 십이지", "start_url": "./", "scope": "./", "display": "fullscreen", "background_color": "#a9e2fb", "theme_color": "#a9e2fb", "lang": "ko", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
